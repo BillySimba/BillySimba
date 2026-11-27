@@ -1,0 +1,51 @@
+<div align="center">
+
+# Hi, I'm Billy Simba 👋
+
+**Full-Stack Software Engineer · Data & Cybersecurity Specialist · Founder of [Simba Photography](https://simba.photography)**
+
+📍 Rochester, NY
+
+[![Simba Photography](https://img.shields.io/badge/Simba_Photography-simba.photography-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://simba.photography)
+[![Developer Bio](https://img.shields.io/badge/Portfolio-simba.photography/personal-1e293b?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://simba.photography/personal.html)
+[![Studio AI Suite](https://img.shields.io/badge/Studio_AI-Interactive_Web_App-4f46e5?style=for-the-badge&logo=pwa&logoColor=white)](https://simba.photography/studio.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-billysimba-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/billysimba/)
+[![Credly](https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/billysimba)
+
+</div>
+
+---
+
+### 🚀 About Me
+
+I design and build production web applications, full-stack JavaScript/Python systems, automated browser & workflow tooling, and cybersecurity/data analytics pipelines — alongside running **[SIMBAPHOTOGRAPHY LLC](https://simba.photography)** in Rochester, NY.
+
+- 🔭 **Currently Building:** Full-stack JavaScript/Node/React apps, PWA storefronts, and automated QA/audit pipelines
+- 🎓 **Education & Credentials:** B.S. Information Technology & Software Engineering (RIT) · Workforce Microelectronics & CMOS Processing (`RIT Certified`) · Verified credentials across IBM, Meta, Google, Microsoft, AWS, and CU Boulder ([Credly Profile](https://www.credly.com/users/billysimba))
+- 📸 **Creative + Engineering:** Combining software architecture with commercial photography at **[simba.photography](https://simba.photography)** ([Link Hub](https://simba.photography/links.html))
+
+---
+
+### 🌟 Featured Live Projects
+
+| Project | Live Site | Stack & Highlights |
+| :--- | :--- | :--- |
+| **[Simba Photography & AI Studio Suite](https://simba.photography)** | [`simba.photography`](https://simba.photography) | Production PWA/Android TWA, client gallery proofing, and browser-based [AI photo engine](https://simba.photography/studio.html) |
+| **[TravelBloom (`travelRecommendation`)](https://github.com/BillySimba/travelRecommendation)** | [`billysimba.github.io/travelRecommendation`](https://billysimba.github.io/travelRecommendation/) | Vanilla ES6+ travel recommendation app with Fetch API JSON search, live local timezones & responsive UI |
+| **[Little Lemon Chicago (`little-lemon-chicago`)](https://github.com/BillySimba/little-lemon-chicago)** | [`little-lemon-chicago-billysimba.surge.sh`](https://little-lemon-chicago-billysimba.surge.sh/) | Accessible React 18 SPA table reservation flow verified with Jest & React Testing Library |
+| **[Google Cybersecurity Portfolio](https://github.com/BillySimba/Billy-Simba-s-GCSC-Project)** | [Repository](https://github.com/BillySimba/Billy-Simba-s-GCSC-Project) | Network security analysis, Linux CLI administration, SQL querying & incident response documentation |
+
+---
+
+### 🛠️ Core Technologies & Domains
+
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-NoSQL-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-PostgreSQL%20%2F%20BigQuery-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-CSS3-E34F26?style=flat-square&logo=html5&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub-Actions%20%26%20Pages-181717?style=flat-square&logo=github&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Linux%20%26%20IAM-DC2626?style=flat-square&logo=linux&logoColor=white)
+![Semiconductors](https://img.shields.io/badge/Semiconductors-CMOS%20Processing-0284C7?style=flat-square)
