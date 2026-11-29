@@ -21,7 +21,7 @@
 I design and build production web applications, full-stack JavaScript/Python systems, automated browser & workflow tooling, and cybersecurity/data analytics pipelines — alongside running **[SIMBAPHOTOGRAPHY LLC](https://simba.photography)** in Rochester, NY.
 
 - 🔭 **Currently Building:** Full-stack JavaScript/Node/React apps, PWA storefronts, and automated QA/audit pipelines
-- 🎓 **Education & Credentials:** B.S. Information Technology & Software Engineering (RIT) · Workforce Microelectronics & CMOS Processing (`RIT Certified`) · Verified credentials across IBM, Meta, Google, Microsoft, AWS, and CU Boulder ([Credly Profile](https://www.credly.com/users/billysimba))
+- 🎓 **Education & Credentials:** International Relations, University of Rochester · Transferring to the University of Maine at Presque Isle (YourPace), B.S. Business Administration, Project Management concentration, January 2027 · Workforce Microelectronics & CMOS Processing (`RIT Certified`) · Verified credentials across IBM, Meta, Google, Microsoft, AWS, and CU Boulder ([Credly Profile](https://www.credly.com/users/billysimba))
 - 📸 **Creative + Engineering:** Combining software architecture with commercial photography at **[simba.photography](https://simba.photography)** ([Link Hub](https://simba.photography/links.html))
 
 ---
