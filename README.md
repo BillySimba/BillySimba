@@ -40,6 +40,18 @@ Full galleries and bookings: [simba.photography](https://simba.photography)
 
 ---
 
+### 🎓 Certificates
+
+Headline credentials, each verified on Coursera:
+
+- **[Deep Learning Specialization](https://www.coursera.org/verify/specialization/UC6L5G6IISGJ)** · DeepLearning.AI
+- **[IBM Full-Stack JavaScript Developer Professional Certificate](https://www.coursera.org/verify/professional-cert/CXRSNCMY4O4C)** · IBM
+- **[Meta Front-End Developer Professional Certificate](https://www.coursera.org/verify/professional-cert/82KBZL3D8M8S)** · Meta
+
+Full list of 66 verified specializations and professional certificates: [certificates folder](certificates/)
+
+---
+
 ### 🌟 Featured Live Projects
 
 | Project | Live Site | Stack & Highlights |
