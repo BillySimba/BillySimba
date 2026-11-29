@@ -26,6 +26,20 @@ I design and build production web applications, full-stack JavaScript/Python sys
 
 ---
 
+### 📸 Photography
+
+Selected work from **Simba Photography**, shot and edited on mobile in Rochester, NY. The full set lives in the [photos folder](photos/).
+
+<p>
+<img src="photos/IMG_20160921_113138.jpg" width="32%" alt="Simba Photography photo" />
+<img src="photos/IMG_20200319_112928_1.jpg" width="32%" alt="Simba Photography photo" />
+<img src="photos/PXL_20211125_211312608.NIGHT.jpg" width="32%" alt="Simba Photography photo" />
+</p>
+
+Full galleries and bookings: [simba.photography](https://simba.photography)
+
+---
+
 ### 🌟 Featured Live Projects
 
 | Project | Live Site | Stack & Highlights |
