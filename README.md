@@ -42,11 +42,12 @@ Full galleries and bookings: [simba.photography](https://simba.photography)
 
 ### 🎓 Certificates
 
-Headline credentials, each verified on Coursera:
+Headline credentials, each with an official verification link:
 
 - **[Deep Learning Specialization](https://www.coursera.org/verify/specialization/UC6L5G6IISGJ)** · DeepLearning.AI
 - **[IBM Full-Stack JavaScript Developer Professional Certificate](https://www.coursera.org/verify/professional-cert/CXRSNCMY4O4C)** · IBM
 - **[Meta Front-End Developer Professional Certificate](https://www.coursera.org/verify/professional-cert/82KBZL3D8M8S)** · Meta
+- **[Semiconductors and Society](https://www.credly.com/go/ziIwXREuDEyHzCgWrEAPwg)** · Rochester Institute of Technology (Credly badge)
 
 Full list of 66 verified specializations and professional certificates: [certificates folder](certificates/)
 
