@@ -43,7 +43,16 @@ Full galleries and bookings: [simba.photography](https://simba.photography)
 ### 🎓 Certificates
 
 Headline credentials, each with an official verification link:
-
+<p>
+<a href="https://www.coursera.org/verify/specialization/UC6L5G6IISGJ"><img src="certificates-highlights/deep-learning.jpg" width="32%" alt="Deep Learning Specialization certificate" /></a>
+<a href="https://www.coursera.org/verify/professional-cert/CXRSNCMY4O4C"><img src="certificates-highlights/ibm-full-stack.jpg" width="32%" alt="IBM Full-Stack JavaScript Developer certificate" /></a>
+<a href="https://www.coursera.org/verify/professional-cert/82KBZL3D8M8S"><img src="certificates-highlights/meta-front-end.jpg" width="32%" alt="Meta Front-End Developer certificate" /></a>
+</p>
+<p>
+<a href="https://www.coursera.org/verify/professional-cert/QJRKT0YTHXIN"><img src="certificates-highlights/google-cybersecurity.jpg" width="32%" alt="Google Cybersecurity Professional Certificate" /></a>
+<a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/a1bc76d29c60ca2f3b00d8fd73bc75a4a5f5b441"><img src="certificates-highlights/datacamp-pytorch.jpg" width="32%" alt="DataCamp Introduction to Deep Learning with PyTorch certificate" /></a>
+<a href="https://www.educative.io/verify-certificate/HUIFDFEQ5T"><img src="certificates-highlights/educative-ml.jpg" width="32%" alt="Educative Machine Learning with NumPy, pandas, scikit-learn, and More certificate" /></a>
+</p>
 - **[Deep Learning Specialization](https://www.coursera.org/verify/specialization/UC6L5G6IISGJ)** · DeepLearning.AI
 - **[IBM Full-Stack JavaScript Developer Professional Certificate](https://www.coursera.org/verify/professional-cert/CXRSNCMY4O4C)** · IBM
 - **[Meta Front-End Developer Professional Certificate](https://www.coursera.org/verify/professional-cert/82KBZL3D8M8S)** · Meta
